@@ -108,7 +108,7 @@
     "@liwo/eslint-config": "workspace:*",
     "@prettier/plugin-xml": "3.4.2",
     "@types/node": "26.6.11",
-    "@unocss/eslint-plugin": "66.13.0",
+    "@unocss/eslint-plugin": "66.13.1",
     "bumpp": "12.3.0",
     "eslint": "10.15.0",
     "eslint-plugin-vuejs-accessibility": "2.6.3",
